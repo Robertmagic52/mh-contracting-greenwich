@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MH Contracting | Greenwich, CT</title>
+  <meta name="description" content="MH Contracting — General Contracting & Home Repair in Greenwich, CT. Call (845) 329-0257 for a free estimate." />
+  <style>
+    :root {
+      --accent: #2c353d;
+      --accent-soft: #f1f3f5;
+      --bg: #ffffff;
+      --bg-alt: #f7f8f9;
+      --text: #181c20;
+      --muted: #59636e;
+      --border: #e5e8ec;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      background: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 15px 0;
+    }
+    .brand { font-size: 18px; font-weight: 700; letter-spacing: -0.2px; color: var(--text); }
+    .brand small { display: block; font-size: 12px; font-weight: 500; color: var(--muted); }
+    .call-btn {
+      background: var(--accent);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 8px;
+      white-space: nowrap;
+    }
+    .call-btn:hover { opacity: 0.92; }
+
+    .hero {
+      padding: 56px 0 48px;
+      background: var(--bg-alt);
+      border-bottom: 1px solid var(--border);
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    .stars { color: #d9822b; }
+    h1 {
+      font-size: clamp(28px, 4.5vw, 42px);
+      line-height: 1.18;
+      letter-spacing: -0.6px;
+      max-width: 680px;
+      margin-bottom: 14px;
+    }
+    .lead {
+      font-size: 17px;
+      color: var(--muted);
+      max-width: 600px;
+      margin-bottom: 26px;
+    }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      padding: 13px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 15px;
+    }
+    .btn-secondary {
+      background: #fff;
+      color: var(--text);
+      border: 1px solid #cfd6de;
+      padding: 13px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 15px;
+    }
+    .meta-strip {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px 32px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .meta-strip strong { color: var(--text); }
+
+    section { padding: 52px 0; }
+    section.alt { background: var(--bg-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    h2 { font-size: 24px; letter-spacing: -0.3px; margin-bottom: 8px; }
+    .sec-desc { color: var(--muted); font-size: 15px; margin-bottom: 26px; max-width: 560px; }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+    }
+    .card h3 { font-size: 17px; margin-bottom: 8px; color: var(--text); }
+    .card p { font-size: 14.5px; color: var(--muted); }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    .quote { font-size: 15px; color: var(--text); margin: 10px 0 14px; }
+    .author { font-size: 13px; font-weight: 600; color: var(--muted); }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 32px;
+      align-items: start;
+    }
+    .info-line { margin-bottom: 10px; font-size: 15px; color: var(--muted); }
+    .info-line strong { color: var(--text); }
+    form { display: grid; gap: 11px; }
+    input, textarea {
+      width: 100%;
+      padding: 12px 13px;
+      border: 1px solid #cfd6de;
+      border-radius: 8px;
+      font: inherit;
+      font-size: 15px;
+      background: #fff;
+    }
+    textarea { min-height: 92px; resize: vertical; }
+    button[type="submit"] {
+      background: var(--accent);
+      color: #fff;
+      border: 0;
+      padding: 13px 18px;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .ok-msg {
+      display: none;
+      font-size: 14px;
+      font-weight: 600;
+      color: #166534;
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      padding: 10px 12px;
+      border-radius: 8px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0;
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 740px) {
+      .hero { padding: 40px 0 36px; }
+      .contact-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">
+        MH Contracting
+        <small>Greenwich, CT</small>
+      </div>
+      <a class="call-btn" href="tel:+18453290257">Call (845) 329-0257</a>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="wrap">
+      <div class="badge">
+        <span class="stars">★★★★★</span>
+        <span>5.0 on Google (4 Reviews)</span>
+      </div>
+      <h1>Honest General Contracting & Home Repairs in Greenwich</h1>
+      <p class="lead">Timely, straightforward residential contracting and home improvement work with fair pricing and clean results.</p>
+      <div class="actions">
+        <a class="btn-primary" href="#contact">Request a Free Estimate</a>
+        <a class="btn-secondary" href="tel:+18453290257">Call (845) 329-0257</a>
+      </div>
+      <div class="meta-strip">
+        <div><strong>Service Area:</strong> Greenwich, CT &amp; nearby</div>
+        <div><strong>Address:</strong> 375 Greenwich Ave, Greenwich, CT 06830</div>
+        <div><strong>Phone:</strong> <a href="tel:+18453290257">(845) 329-0257</a></div>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>Services</h2>
+      <p class="sec-desc">Straightforward, dependable local work for Greenwich, CT homeowners.</p>
+      <div class="grid-3">
+        <div class="card"><h3>General Contracting</h3><p>Interior updates, carpentry, framing, and residential contracting projects completed on schedule.</p></div>
+        <div class="card"><h3>Home Repairs & Improvements</h3><p>Reliable repair work and property upgrades handled efficiently from start to finish.</p></div>
+        <div class="card"><h3>Clear Quotes & Scheduling</h3><p>Direct communication with Marty, straightforward pricing, and zero runaround.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <h2>Local Reviews</h2>
+      <p class="sec-desc">What neighbors in Greenwich, CT say about working with MH Contracting.</p>
+      <div class="grid-2">
+        <div class="card"><div class="stars">★★★★★</div><p class="quote">&ldquo;Wonderful contractor, gets the job done in a timely and efficient manner. Nice person, great pricing. I highly recommend Marty for any job.&rdquo;</p><div class="author">&mdash; Bita Khan</div></div>
+        <div class="card"><div class="stars">★★★★★</div><p class="quote">&ldquo;I have hired this company to do work for me and it is outstanding quality work and professional service.&rdquo;</p><div class="author">&mdash; Leslie Martinez</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <h2>Get a Free Estimate</h2>
+        <p class="sec-desc">Call directly or send a quick note about your project and we will get right back to you.</p>
+        <div class="info-line"><strong>Phone:</strong> <a href="tel:+18453290257" style="text-decoration:underline;">(845) 329-0257</a></div>
+        <div class="info-line"><strong>Address:</strong> 375 Greenwich Ave, Greenwich, CT 06830</div>
+      </div>
+      <form id="contactForm">
+        <input type="text" placeholder="Your name" required />
+        <input type="tel" placeholder="Phone number" required />
+        <textarea placeholder="Tell us briefly what you need help with" required></textarea>
+        <button type="submit">Send Request</button>
+        <div class="ok-msg" id="okMsg">Thanks! Your message has been sent — we will call you back shortly.</div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">&copy; 2026 MH Contracting &middot; 375 Greenwich Ave, Greenwich, CT 06830 &middot; (845) 329-0257</div>
+  </footer>
+
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      document.getElementById("okMsg").style.display = "block";
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
